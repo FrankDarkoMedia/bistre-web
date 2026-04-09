@@ -1,0 +1,11 @@
+{
+  "applinks": {
+    "apps": [],
+    "details": [
+      {
+        "appID": "HPN3QJQ6UD.app.bistre.ios",
+        "paths": ["/auth/callback*"]
+      }
+    ]
+  }
+}
